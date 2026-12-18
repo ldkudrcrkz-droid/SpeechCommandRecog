@@ -1,0 +1,49 @@
+{
+  "active_profile": "WASD + E/Enter/Esc (common PC games)",
+  "settings": {
+    "step_seconds": 0.3,
+    "sequence_move_seconds": 1.0,
+    "max_hold_seconds": 5.0
+  },
+  "profiles": {
+    "WASD + Z/X/C (original game)": {
+      "MOVE_UP": "w",
+      "MOVE_DOWN": "s",
+      "MOVE_LEFT": "a",
+      "MOVE_RIGHT": "d",
+      "INTERACT": "z",
+      "CONFIRM": "z",
+      "CANCEL": "x",
+      "OPEN_MENU": "c",
+      "OPEN_INVENTORY": "i",
+      "JUMP": "space",
+      "ATTACK": "j"
+    },
+    "WASD + E/Enter/Esc (common PC games)": {
+      "MOVE_UP": "w",
+      "MOVE_DOWN": "s",
+      "MOVE_LEFT": "a",
+      "MOVE_RIGHT": "d",
+      "INTERACT": "e",
+      "CONFIRM": "enter",
+      "CANCEL": "esc",
+      "OPEN_MENU": "esc",
+      "OPEN_INVENTORY": "i",
+      "JUMP": "space",
+      "ATTACK": "f"
+    },
+    "Arrow keys + Z/X (retro style)": {
+      "MOVE_UP": "up",
+      "MOVE_DOWN": "down",
+      "MOVE_LEFT": "left",
+      "MOVE_RIGHT": "right",
+      "INTERACT": "z",
+      "CONFIRM": "enter",
+      "CANCEL": "x",
+      "OPEN_MENU": "c",
+      "OPEN_INVENTORY": "i",
+      "JUMP": "space",
+      "ATTACK": "z"
+    }
+  }
+}
